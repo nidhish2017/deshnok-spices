@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Deshnok Spices</title>
+  <meta name="description" content="Our story, our heritage, our commitment to quality. Deshnok Spices — authentic Indian spice exports." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <style>
+    .about-hero {
+      min-height: 65vh;
+      display: flex;
+      align-items: flex-end;
+      padding-bottom: 100px;
+      padding-top: 180px;
+      position: relative;
+      overflow: hidden;
+      background: var(--deep);
+    }
+    .about-hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, var(--black) 0%, rgba(10,8,5,0.6) 60%, transparent 100%);
+      z-index: 1;
+    }
+    .about-hero-particles {
+      position: absolute; inset: 0; z-index: 0; overflow: hidden;
+    }
+    .about-hero-particles::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: 
+        radial-gradient(ellipse 80% 50% at 60% 40%, rgba(200,100,26,0.07) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 60% at 20% 80%, rgba(201,168,76,0.04) 0%, transparent 60%);
+    }
+    .about-hero-line {
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 1px; background: linear-gradient(to right, transparent, rgba(200,100,26,0.3), transparent);
+      z-index: 2;
+    }
+    .about-hero .container { position: relative; z-index: 3; }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="brand">Deshnok</span>
+      <span class="tagline-nav">Spices &amp; Exports</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- ABOUT HERO — no external image, pure CSS atmosphere -->
+  <div class="about-hero">
+    <div class="about-hero-particles"></div>
+    <div class="about-hero-overlay"></div>
+    <div class="about-hero-line"></div>
+    <div class="container">
+      <span class="section-label" data-aos="fade-up">Our Story</span>
+      <h1 data-aos="fade-up" data-aos-delay="80" style="max-width:700px;">
+        Rooted in Rajasthan.<br /><em style="color:var(--accent)">Trusted worldwide.</em>
+      </h1>
+      <p data-aos="fade-up" data-aos-delay="160" style="margin-top:24px;font-size:1.05rem;color:var(--text);max-width:520px;line-height:1.8;">
+        A family business grown from the desert soil of Rajasthan into one of India's most trusted spice exporters.
+      </p>
+    </div>
+  </div>
+
+  <!-- STORY SECTION -->
+  <section>
+    <div class="container">
+      <div class="about-story">
+        <div class="about-story-sticky" data-aos="fade-right">
+          <span class="section-label">Founded 2026</span>
+          <h2>Promise of<br />uncompromising<br />quality</h2>
+          <div class="divider"></div>
+          <p style="color:var(--warm);font-size:1rem;font-style:italic;line-height:1.8;">"We started with one principle: never compromise on what goes into the bag. That principle has not changed."</p>
+          <p style="margin-top:12px;font-size:0.8rem;color:var(--muted);">— Founder, Deshnok Spices</p>
+        </div>
+
+        <div>
+          <div data-aos="fade-up">
+            <h3 style="margin-bottom:20px;">How we began</h3>
+            <p style="margin-bottom:20px;">Deshnok Spices was founded in 2026 drawing inspiration from the historic town of Deshnok, near Bikaner, Rajasthan — a region long celebrated for its agricultural richness and proximity to India's spice trading routes. The founder's promise to deliver on customer expectations is the reason Deshnok Spices is trusted by clients all over the world.</p>
+            <p style="margin-bottom:60px;">The company grew through relationships — with farmers who trusted us, buyers who returned to us, and markets that came to depend on the consistency only Deshnok could deliver.</p>
+          </div>
+
+          <div data-aos="fade-up">
+            <h3 style="margin-bottom:20px;">What we stand for</h3>
+            <p style="margin-bottom:20px;">We believe that a spice is only as good as the soil it's grown in and the hands that process it. That's why we work directly with farmers across Rajasthan — bypassing middlemen to ensure freshness, fair pricing, and traceability from field to final packaging.</p>
+            <p style="margin-bottom:60px;">Every product we export carries a batch number, a source region, and a quality certificate. Not because regulations demand it — but because we believe our buyers deserve to know exactly what they're receiving.</p>
+          </div>
+
+          <div data-aos="fade-up">
+            <h3 style="margin-bottom:28px;">Our export markets</h3>
+            <div class="export-grid">
+              <div class="export-item">
+                <div class="export-flag">🇦🇪</div>
+                <div class="export-info">
+                  <div class="name">United Arab Emirates</div>
+                  <div class="status">Clients have continued to trust us.</div>
+                </div>
+              </div>
+              <div class="export-item">
+                <div class="export-flag">🇺🇸</div>
+                <div class="export-info">
+                  <div class="name">United States</div>
+                  <div class="status">Clients keep returning to us.</div>
+                </div>
+              </div>
+              <div class="export-item">
+                <div class="export-flag">🇳🇵</div>
+                <div class="export-info">
+                  <div class="name">Nepal</div>
+                  <div class="status">Quality unmatched in the region.</div>
+                </div>
+              </div>
+              <div class="export-item">
+                <div class="export-flag">🇨🇦</div>
+                <div class="export-info">
+                  <div class="name">Canada</div>
+                  <div class="status">Loyal clients, on-time delivery, exceptional quality.</div>
+                </div>
+              </div>
+              <div class="export-item">
+                <div class="export-flag">🇮🇳</div>
+                <div class="export-info">
+                  <div class="name">Pan India (B2B)</div>
+                  <div class="status">Domestic distribution</div>
+                </div>
+              </div>
+              <div class="export-item" style="border:1px dashed var(--border);opacity:0.6;">
+                <div class="export-flag">🌍</div>
+                <div class="export-info">
+                  <div class="name">Expanding Markets</div>
+                  <div class="status">Inquiries welcome</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section style="background:var(--deep);padding:120px 0;">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">What We Believe</span>
+        <h2>Our commitments</h2>
+      </div>
+      <div class="value-cards">
+        <div class="value-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="value-num">01</div>
+          <h4>Farm Partnerships</h4>
+          <p>We work directly with 40+ farming families across Rajasthan, ensuring fair pay, sustainable practices, and consistent supply.</p>
+        </div>
+        <div class="value-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="value-num">02</div>
+          <h4>Lab-Tested Purity</h4>
+          <p>Every batch is tested for moisture, volatile oil content, microbial load, and heavy metals before it leaves our facility.</p>
+        </div>
+        <div class="value-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="value-num">03</div>
+          <h4>Zero Adulteration</h4>
+          <p>No artificial colour. No added starch. No fillers. Our spices are exactly what they claim to be — and nothing more.</p>
+        </div>
+        <div class="value-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="value-num">04</div>
+          <h4>Export Compliance</h4>
+          <p>We are registered with APEDA and comply with FDA, EU, and FSSAI standards for every shipment we send worldwide.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM / FOUNDER SECTION -->
+  <section>
+    <div class="container">
+      <div class="about-strip" style="grid-template-columns:1.1fr 1fr;">
+        <div data-aos="fade-right">
+          <span class="section-label">Our Leadership</span>
+          <h2>Built on<br />trust &amp; expertise</h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:20px;">Deshnok Spices is led by a team of spice traders, agronomists, and export professionals with deep roots in the Bikaner agricultural ecosystem. Our operations are overseen personally by the founding family, ensuring every shipment maintains the values the company was built on.</p>
+          <p style="margin-bottom:32px;">We maintain direct contact with every buyer — no automated emails, no call centres. When you contact Deshnok Spices, you speak with the people who know the product inside out.</p>
+          <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+        </div>
+        <div class="about-strip-img" data-aos="fade-left" data-aos-delay="100">
+          <img src="assets/team.jpg" alt="Deshnok Spices team" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section style="background:var(--deep);padding:80px 0;">
+    <div class="container" data-aos="fade-up">
+      <div class="section-header" style="margin-bottom:40px;">
+        <span class="section-label">Compliance</span>
+        <h3>Certifications &amp; Registrations</h3>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;">
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px 20px;text-align:center;transition:var(--transition);" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'">
+          <div style="font-size:2rem;margin-bottom:8px;">🏛️</div>
+          <div style="font-size:0.85rem;color:var(--light);font-weight:500;">FSSAI Licensed</div>
+          <div style="font-size:0.72rem;color:var(--muted);margin-top:4px;">India Food Safety</div>
+        </div>
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px 20px;text-align:center;transition:var(--transition);" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'">
+          <div style="font-size:2rem;margin-bottom:8px;">📋</div>
+          <div style="font-size:0.85rem;color:var(--light);font-weight:500;">APEDA Registered</div>
+          <div style="font-size:0.72rem;color:var(--muted);margin-top:4px;">Agricultural Export</div>
+        </div>
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px 20px;text-align:center;transition:var(--transition);" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'">
+          <div style="font-size:2rem;margin-bottom:8px;">🇺🇸</div>
+          <div style="font-size:0.85rem;color:var(--light);font-weight:500;">FDA Compliant</div>
+          <div style="font-size:0.72rem;color:var(--muted);margin-top:4px;">US Import Ready</div>
+        </div>
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px 20px;text-align:center;transition:var(--transition);" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'">
+          <div style="font-size:2rem;margin-bottom:8px;">🌿</div>
+          <div style="font-size:0.85rem;color:var(--light);font-weight:500;">Spices Board India</div>
+          <div style="font-size:0.72rem;color:var(--muted);margin-top:4px;">Registered Exporter</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand">Deshnok Spices</span>
+          <span class="sub">Est. 2026 · Delhi, New Delhi</span>
+          <p>Premium Indian spices, sourced from trusted farmers and exported globally.</p>
+        </div>
+        <div class="footer-col"><h4>Navigate</h4><ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Products</h4><ul>
+          <li><a href="product-detail.html?product=turmeric">Turmeric</a></li>
+          <li><a href="product-detail.html?product=chili">Red Chili</a></li>
+          <li><a href="product-detail.html?product=coriander">Coriander</a></li>
+          <li><a href="product-detail.html?product=garam-masala">Garam Masala</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul>
+          <li><a href="tel:+919654358513">+91 96543 58513</a></li>
+          <li><a href="mailto:sharmanidhish2@gmail.com">sharmanidhish2@gmail.com</a></li>
+          <li><a href="#">Delhi, India</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Deshnok Spices. All rights reserved.</p>
+        <p style="color:var(--muted);">Pure · Authentic · Global</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

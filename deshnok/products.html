@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Deshnok Spices</title>
+  <meta name="description" content="Explore our full range of premium export-grade Indian spices." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="brand">Deshnok</span>
+      <span class="tagline-nav">Spices &amp; Exports</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" class="active">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header" style="background: var(--deep); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <span class="section-label" data-aos="fade-up">Premium Collection</span>
+      <h1 data-aos="fade-up" data-aos-delay="60">Our Spices</h1>
+      <p data-aos="fade-up" data-aos-delay="120" style="margin-top:16px;color:var(--warm);max-width:520px;">Every spice we offer carries the flavour of Indian soil, the knowledge of generations, and the precision of international export standards.</p>
+    </div>
+  </div>
+
+  <!-- FILTER BAR -->
+  <div style="background:var(--deep);padding:32px 0;border-bottom:1px solid var(--border);">
+    <div class="container" style="display:flex;gap:12px;flex-wrap:wrap;" data-aos="fade-up">
+      <button class="filter-btn active" onclick="filterProducts('all', this)">All Products</button>
+      <button class="filter-btn" onclick="filterProducts('ground', this)">Raw Spices</button>
+      <button class="filter-btn" onclick="filterProducts('whole', this)">Powdered Spices</button>
+      <button class="filter-btn" onclick="filterProducts('seed', this)">Seeds</button>
+      <button class="filter-btn" onclick="filterProducts('blend', this)">Blends</button>
+    </div>
+  </div>
+
+  <style>
+    .filter-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--warm);
+      padding: 10px 24px;
+      border-radius: 100px;
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .filter-btn:hover, .filter-btn.active {
+      border-color: var(--accent);
+      color: var(--white);
+      background: rgba(200,100,26,0.08);
+    }
+    .product-card[data-cat] { transition: opacity 0.4s, transform 0.4s; }
+    .product-card.hidden { opacity: 0; pointer-events: none; transform: scale(0.96); display: none; }
+  </style>
+
+  <!-- PRODUCTS GRID -->
+  <section>
+    <div class="container">
+      <div class="products-grid" id="products-grid">
+
+        <div class="product-card" data-cat="ground" data-aos="fade-up" data-aos-delay="0" onclick="window.location.href='product-detail.html?product=turmeric'">
+          <div class="product-card-img"><img src="assets/turmeric-powder.jpg" alt="Turmeric Powder" /></div>
+          <div class="product-card-body">
+            <div class="product-card-tag">Powdered Spice</div>
+            <h3>Turmeric Powder</h3>
+            <p>High-curcumin turmeric from Rajasthan. Golden hue, earthy depth, and unmatched purity.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <span style="font-size:0.72rem;color:var(--muted);">Export Grade</span>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="whole" data-aos="fade-up" data-aos-delay="60" onclick="window.location.href='product-detail.html?product=chili'">
+          <div class="product-card-img"><img src="assets/red-chilli.jpg" alt="Red Chili" /></div>
+          <div class="product-card-body">
+            <div class="product-card-tag">Raw Spices &amp; Raw</div>
+            <h3>Red Chili</h3>
+            <p>Fiery, fragrant, and deeply satisfying. Sourced from high-heat varieties across Rajasthan.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <span style="font-size:0.72rem;color:var(--muted);">Export Grade</span>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="seed" data-aos="fade-up" data-aos-delay="120" onclick="window.location.href='product-detail.html?product=coriander'">
+          <div class="product-card-img"><img src="assets/coriander.jpg" alt="Coriander" /></div>
+          <div class="product-card-body">
+            <div class="product-card-tag">Seeds &amp; Ground</div>
+            <h3>Coriander</h3>
+            <p>Mild and citrusy, hand-cleaned coriander seeds and freshly ground powder.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <span style="font-size:0.72rem;color:var(--muted);">Export Grade</span>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="blend" data-aos="fade-up" data-aos-delay="180" onclick="window.location.href='product-detail.html?product=garam-masala'">
+          <div class="product-card-img"><img src="assets/garam-masala.jpg" alt="Garam Masala" /></div>
+          <div class="product-card-body">
+            <div class="product-card-tag">Signature Blend</div>
+            <h3>Garam Masala</h3>
+            <p>Eight whole spices, slow-roasted and stone-ground. A defining Rajasthani flavour.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <span style="font-size:0.72rem;color:var(--muted);">Export Grade</span>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="ground" data-aos="fade-up" data-aos-delay="240" onclick="window.location.href='product-detail.html?product=cumin'">
+          <div class="product-card-img"><img src="assets/cumin.jpg" alt="Cumin" /></div>
+          <div class="product-card-body">
+            <div class="product-card-tag">Ground</div>
+            <h3>Cumin Seeds</h3>
+            <p>Nutty, warm, and richly aromatic. The backbone of Indian cooking, exported premium grade.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <span style="font-size:0.72rem;color:var(--muted);">Export Grade</span>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="ground" data-aos="fade-up" data-aos-delay="300" onclick="window.location.href='product-detail.html?product=green-cardamom'">
+          <div class="product-card-img"><img src="assets/green-cardamom.jpg" alt="Green Cardamom" /></div>
+          <div class="product-card-body">
+            <div class="product-card-tag">Full Pods</div>
+            <h3>Green Cardamom</h3>
+            <p>The queen of spices. Delicate, floral, and intensely fragrant green pods — hand-selected.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <span style="font-size:0.72rem;color:var(--muted);">Premium Select</span>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="ground" data-aos="fade-up" data-aos-delay="60" onclick="window.location.href='product-detail.html?product=black-pepper'">
+          <div class="product-card-img"><img src="assets/pepper.jpg" alt="Black Pepper" /></div>
+          <div class="product-card-body">
+            <div class="product-card-tag">Ground Raw &amp; Whole</div>
+            <h3>Black Pepper</h3>
+            <p>Bold and pungent Malabar black pepper — the most traded spice in history, perfected.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <span style="font-size:0.72rem;color:var(--muted);">Export Grade</span>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="seed" data-aos="fade-up" data-aos-delay="120" onclick="window.location.href='product-detail.html?product=poppy'">
+          <div class="product-card-img"><img src="assets/poppy.jpg" alt="Poppy" /></div>
+          <div class="product-card-body">
+            <div class="product-card-tag">Seeds</div>
+            <h3>Poppy Seeds</h3>
+            <p>Soft, nutty richness with a delicate aroma — carefully selected poppy seeds, cleaned and refined for smooth texture and elevated culinary use.</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            <span style="font-size:0.72rem;color:var(--muted);">Export Grade</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="background:var(--deep);padding:80px 0;">
+    <div class="container" style="text-align:center;" data-aos="fade-up">
+      <h3 style="margin-bottom:16px;">Looking for bulk or custom orders?</h3>
+      <p style="margin:0 auto 40px;max-width:480px;color:var(--warm);">We supply to exporters, restaurants, and food manufacturers. Contact us for pricing, sampling, and logistics.</p>
+      <a href="contact.html" class="btn btn-primary">Request a Sample</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand">Deshnok Spices</span>
+          <span class="sub">Est. 2026 · Delhi, India</span>
+          <p>Premium Indian spices, sourced from trusted farmers and exported globally with care, quality, and authenticity.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="product-detail.html?product=turmeric">Turmeric</a></li>
+            <li><a href="product-detail.html?product=chili">Red Chili</a></li>
+            <li><a href="product-detail.html?product=coriander">Coriander</a></li>
+            <li><a href="product-detail.html?product=garam-masala">Garam Masala</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+919654358513">+91 96543 58513</a></li>
+            <li><a href="/cdn-cgi/l/email-protection#e5968d849788848b8c818d8c968dd7a58288848c89cb868a88"><span class="__cf_email__" data-cfemail="bdced5dccfd0dcd3d4d9d5d4ced58ffddad0dcd4d193ded2d0">[email&#160;protected]</span></a></li>
+            <li><a href="#">Delhi, India</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Deshnok Spices. All rights reserved.</p>
+        <p style="color:var(--muted);">Pure · Authentic · Global</p>
+      </div>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+  <script>
+    function filterProducts(cat, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('#products-grid .product-card').forEach(card => {
+        const cats = card.dataset.cat || '';
+        if (cat === 'all' || cats.includes(cat)) {
+          card.style.display = '';
+       

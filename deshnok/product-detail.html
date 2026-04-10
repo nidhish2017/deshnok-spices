@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details — Deshnok Spices</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="brand">Deshnok</span>
+      <span class="tagline-nav">Spices &amp; Exports</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" class="active">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <section style="padding-top:140px;padding-bottom:100px;">
+    <div class="container">
+      <a href="products.html" class="back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        Back to Products
+      </a>
+
+      <div class="detail-grid">
+        <div class="detail-img-wrap" data-aos="fade-right">
+          <img id="product-image" src="" alt="Product" />
+        </div>
+
+        <div data-aos="fade-left" data-aos-delay="100">
+          <div class="detail-badge">
+            <span id="product-cat" style="font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--accent);"></span>
+            <span style="width:4px;height:4px;border-radius:50%;background:var(--accent);display:inline-block;margin:0 8px;"></span>
+            <span style="font-size:0.65rem;letter-spacing:0.2em;color:var(--muted);">Export Grade</span>
+          </div>
+
+          <h1 id="product-name"></h1>
+          <p class="detail-desc" id="product-desc" style="margin-top:16px;font-size:1rem;line-height:1.8;color:var(--warm);max-width:none;"></p>
+
+          <div class="detail-specs" id="product-specs">
+            <div class="spec-item">
+              <div class="spec-label">Origin</div>
+              <div class="spec-value" id="spec-origin">Rajasthan, India</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-label">Form</div>
+              <div class="spec-value" id="spec-form">—</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-label">Packing</div>
+              <div class="spec-value">50g · 100g · 1kg · Bulk</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-label">MOQ</div>
+              <div class="spec-value">100 kg per variant</div>
+            </div>
+          </div>
+
+          <ul class="detail-features" id="product-features">
+            <li>
+              <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <div>
+                <strong style="color:var(--light);font-weight:500;">Export Grade Certified</strong>
+                <p style="max-width:none;margin-top:2px;font-size:0.82rem;">Meets FSSAI, EU, and US FDA import standards for quality and purity.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <div>
+                <strong style="color:var(--light);font-weight:500;">Zero Additives</strong>
+                <p style="max-width:none;margin-top:2px;font-size:0.82rem;">No artificial colour, flavour, or preservatives. 100% pure spice, nothing else.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <div>
+                <strong style="color:var(--light);font-weight:500;">Moisture-Controlled Packaging</strong>
+                <p style="max-width:none;margin-top:2px;font-size:0.82rem;">Sealed in food-grade, UV-protected packaging to preserve freshness during transit.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <div>
+                <strong style="color:var(--light);font-weight:500;">Batch-Tested Quality</strong>
+                <p style="max-width:none;margin-top:2px;font-size:0.82rem;">Every shipment is laboratory tested for contaminants, moisture, and volatile oil content.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div style="display:flex;gap:16px;flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-primary">
+              Request a Sample
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="products.html" class="btn btn-outline">More Products</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--deep);padding:100px 0;">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">Also Explore</span>
+        <h2>Related Products</h2>
+      </div>
+      <div class="products-grid" id="related-grid"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand">Deshnok Spices</span>
+          <span class="sub">Est. 2026 · Delhi, India</span>
+          <p>Premium Indian spices, sourced from trusted farmers and exported globally.</p>
+        </div>
+        <div class="footer-col"><h4>Navigate</h4><ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Products</h4><ul>
+          <li><a href="product-detail.html?product=turmeric">Turmeric</a></li>
+          <li><a href="product-detail.html?product=chili">Red Chili</a></li>
+          <li><a href="product-detail.html?product=coriander">Coriander</a></li>
+          <li><a href="product-detail.html?product=garam-masala">Garam Masala</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul>
+          <li><a href="tel:+919654358513">+91 96543 58513</a></li>
+          <li><a href="mailto:sharmanidhish2@gmail.com">sharmanidhish2@gmail.com</a></li>
+          <li><a href="#">Delhi, India</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Deshnok Spices. All rights reserved.</p>
+        <p style="color:var(--muted);">Pure · Authentic · Global</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // All products — keys must match what's passed in ?product= from index.html and products.html
+    const products = {
+      'turmeric': {
+        name: 'Turmeric Powder',
+        cat: 'Ground Spice',
+        img: 'assets/turmeric.jpg',
+        form: 'Ground Powder',
+        origin: 'Rajasthan & Gujarat, India',
+        desc: 'Our Turmeric Powder is sourced from the finest curcumin-rich farms of Rajasthan and Gujarat. Stone-ground to preserve its natural oils and aroma, this vibrant golden powder carries the warmth, depth, and health properties that have made Indian turmeric the world\'s most sought-after spice.',
+      },
+      'turmeric powder': {
+        name: 'Turmeric Powder',
+        cat: 'Ground Spice',
+        img: 'assets/turmeric.jpg',
+        form: 'Ground Powder',
+        origin: 'Rajasthan & Gujarat, India',
+        desc: 'Our Turmeric Powder is sourced from the finest curcumin-rich farms of Rajasthan and Gujarat. Stone-ground to preserve its natural oils and aroma, this vibrant golden powder carries the warmth, depth, and health properties that have made Indian turmeric the world\'s most sought-after spice.',
+      },
+      'chili': {
+        name: 'Red Chili',
+        cat: 'Whole & Ground',
+        img: 'assets/red-chili.jpg',
+        form: 'Whole & Ground Powder',
+        origin: 'Rajasthan, India',
+        desc: 'Our Red Chili is sourced from premium chili-growing belts across Rajasthan. Delivering authentic heat, deep red colour, and a complex pungent aroma, it is a staple in Indian kitchens and increasingly in international food manufacturing. Available whole, de-stemmed, and finely ground.',
+      },
+      'coriander': {
+        name: 'Coriander',
+        cat: 'Seeds & Ground',
+        img: 'assets/coriander.jpg',
+        form: 'Seeds & Ground Powder',
+        origin: 'Rajasthan, India',
+        desc: 'Harvested from Rajasthan\'s fertile soils, our coriander seeds and ground powder are prized for their mild, citrusy, slightly sweet flavour profile. Machine-cleaned and hand-inspected for export quality, available in whole seeds and finely ground form.',
+      },
+      'garam-masala': {
+        name: 'Garam Masala',
+        cat: 'Signature Blend',
+        img: 'assets/garam-masala.jpg',
+        form: 'Ground Spice Blend',
+        origin: 'Blended in Delhi, India',
+        desc: 'A heritage Rajasthani recipe — eight premium whole spices slow-roasted on stone and stone-ground in small batches. Our Garam Masala is warm, complex, and deeply aromatic, without the harshness of commercially blended alternatives. No fillers. No artificial aroma.',
+      },
+      'cumin': {
+        name: 'Cumin Seeds',
+        cat: 'Whole Seeds',
+        img: 'assets/cumin.jpg',
+        form: 'Whole Seeds & Ground',
+        origin: 'Rajasthan, India',
+        desc: 'Rajasthani cumin is celebrated for its intensely nutty, earthy fragrance — a result of the dry desert climate that concentrates its essential oils. Our cumin seeds are machine-cleaned, graded, and exported in sealed bags to retain maximum freshness and volatile oil content.',
+      },
+      'green-cardamom': {
+        name: 'Green Cardamom',
+        cat: 'Whole Pods',
+        img: 'assets/green-cardamom.jpg',
+        form: 'Whole Pods',
+        origin: 'Kerala & Karnataka, India',
+        desc: 'Hand-selected green cardamom pods from southern Indian highlands. Known for their delicate floral aroma and complex flavour, our cardamom pods are individually inspected to ensure only premium-grade pods reach the export market. Perfect for desserts, chai, and savoury dishes.',
+      },
+      'cardamom': {
+        name: 'Green Cardamom',
+        cat: 'Whole Pods',
+        img: 'assets/cardamom.jpg',
+        form: 'Whole Pods',
+        origin: 'Kerala & Karnataka, India',
+        desc: 'Hand-selected green cardamom pods from southern Indian highlands. Known for their delicate floral aroma and complex flavour, our cardamom pods are individually inspected to ensure only premium-grade pods reach the export market.',
+      },
+      'black-pepper': {
+        name: 'Black Pepper',
+        cat: 'Peppercorns',
+        img: 'assets/pepper.jpg',
+        form: 'Whole Peppercorns & Ground',
+        origin: 'Kerala, India',
+        desc: 'Black pepper — the king of spices. Bold, pungent, and intensely aromatic, sourced directly from coastal Kerala\'s Malabar belt. Our black pepper delivers a sharp, lingering heat with complex earthy undertones. Available as whole peppercorns and as coarsely or finely ground pepper.',
+      },
+      'poppy': {
+        name: 'Poppy Seeds',
+        cat: 'Seeds',
+        img: 'assets/poppy.jpg',
+        form: 'Whole Seeds',
+        origin: 'Rajasthan, India',
+        desc: 'Carefully selected poppy seeds, cleaned and refined for smooth texture and elevated culinary use. Our poppy seeds carry a delicate nutty richness with a mild, pleasant aroma. Ideal for baked goods, curries, and garnishing, they are processed under strict hygiene and quality controls.',
+      },
+      'black cardamom': {
+        name: 'Black Cardamom',
+        cat: 'Whole Pods',
+        img: 'assets/black-cardamom.jpg',
+        form: 'Whole Dried Pods',
+        origin: 'Sikkim & North India',
+        desc: 'Intense, smoky, and full-bodied — our Black Cardamom is sourced from high-altitude farms in Sikkim and North India. Slow-dried over fire to develop its distinctive smoky depth, it imparts a powerful camphor-like warmth to biryanis, stews, and masalas. A bold, complex spice for serious cooking.',
+      },
+      'black cardamom': {
+        name: 'Black Cardamom',
+        cat: 'Whole Pods',
+        img: 'assets/black-cardamom.jpg',
+        form: 'Whole Dried Pods',
+        origin: 'Sikkim & North India',
+        desc: 'Intense, smoky, and full-bodied — our Black Cardamom is sourced from high-altitude farms in Sikkim and North India. Slow-dried over fire to develop its distinctive smoky depth, it imparts a powerful camphor-like warmth to biryanis, stews, and masalas.',
+      },
+      'mustard seeds': {
+        name: 'Mustard Seeds',
+        cat: 'Whole Seeds',
+        img: 'assets/mustard.jpg',
+        form: 'Whole Seeds',
+        origin: 'Rajasthan, India',
+        desc: 'Sharp, nutty, and full of character — our Mustard Seeds are sourced from premium mustard-growing regions of Rajasthan. Carefully cleaned and graded for bold flavour and a crisp, pungent finish. Available as black, brown, or yellow mustard seeds for various culinary applications and oil extraction.',
+      },
+      'cinnamon': {
+        name: 'Cinnamon',
+        cat: 'Bark & Ground',
+        img: 'assets/cinnamon.jpg',
+        form: 'Sticks & Ground Powder',
+        origin: 'Sri Lanka & South India',
+        desc: 'Sweet, woody warmth with a delicate, complex spice — our Cinnamon is carefully selected and sourced from premium growing regions. Whether as whole sticks or finely ground powder, it delivers depth, aroma, and beautiful balance to both sweet and savoury preparations.',
+      },
+      'black pepper': {
+        name: 'Black Pepper',
+        cat: 'Peppercorns',
+        img: 'assets/pepper.jpg',
+        form: 'Whole Peppercorns & Ground',
+        origin: 'Kerala, India',
+        desc: 'Black pepper — the king of spices. Bold, pungent, and intensely aromatic, sourced directly from coastal Kerala\'s Malabar belt. Our black pepper delivers a sharp, lingering heat with complex earthy undertones. Available as whole peppercorns and as coarsely or finely ground pepper.',
+      },
+      'fenugreek': {
+        name: 'Fenugreek',
+        cat: 'Seeds & Leaves',
+        img: 'assets/fenugreek.jpg',
+        form: 'Whole Seeds & Ground',
+        origin: 'Rajasthan, India',
+        desc: 'Robust, earthy, and full-flavoured — our Fenugreek is sourced from high-grade farms in Rajasthan, a leading fenugreek-producing region. Processed for purity and a distinctive, slightly bitter yet warming taste, it is a key ingredient in Indian cooking and widely used in food manufacturing globally.',
+      },
+      'green cardamom': {
+        name: 'Green Cardamom',
+        cat: 'Whole Pods',
+        img: 'assets/green-cardamom.jpg',
+        form: 'Whole Pods',
+        origin: 'Kerala & Karnataka, India',
+        desc: 'Sweet, floral, and intensely aromatic — our Green Cardamom pods are hand-selected from premium highland farms in southern India. Each pod is individually inspected for size, colour, and volatile oil content to ensure only the finest pods reach export markets.',
+      },
+      'clove': {
+        name: 'Clove',
+        cat: 'Whole & Ground',
+        img: 'assets/clove.jpg',
+        form: 'Whole Buds & Ground',
+        origin: 'Kerala & Tamil Nadu, India',
+        desc: 'Intense, warm, and deeply aromatic — our Cloves are sourced from premium growing regions in South India. Carefully processed to preserve their powerful eugenol content, they deliver a bold, lasting warmth to masalas, biryanis, spiced desserts, and herbal preparations.',
+      },
+      'cumin': {
+        name: 'Cumin Seeds',
+        cat: 'Whole Seeds',
+        img: 'assets/cumin.jpg',
+        form: 'Whole Seeds & Ground',
+        origin: 'Rajasthan, India',
+        desc: 'Rajasthani cumin is celebrated for its intensely nutty, earthy fragrance — a result of the dry desert climate that concentrates its essential oils. Our cumin seeds are machine-cleaned, graded, and exported in sealed bags to retain maximum freshness and volatile oil content.',
+      },
+      'fennel': {
+        name: 'Fennel Seeds',
+        cat: 'Whole Seeds',
+        img: 'assets/fennel.jpg',
+        form: 'Whole Seeds',
+        origin: 'Rajasthan & Gujarat, India',
+        desc: 'Delicately sweet with a fresh, herbal anise note — our Fennel Seeds are hand-selected from premium farms across Rajasthan and Gujarat. Offering beautiful balance, a clean aroma, and a refreshing finish, they are prized in cooking, digestive preparations, and herbal blends worldwide.',
+      },
+    };
+
+    // Normalise key for lookup — handle spaces and capitalisation
+    const raw = new URLSearchParams(window.location.search).get('product') || 'turmeric';
+    const key = raw.toLowerCase().trim();
+    const p = products[key] || products['turmeric'];
+
+    document.getElementById('product-image').src = p.img;
+    document.getElementById('product-image').alt = p.name;
+    document.getElementById('product-name').textContent = p.name;
+    document.getElementById('product-cat').textContent = p.cat;
+    document.getElementById('product-desc').textContent = p.desc;
+    document.getElementById('spec-form').textContent = p.form;
+    if (document.getElementById('spec-origin')) document.getElementById('spec-origin').textContent = p.origin || 'Rajasthan, India';
+    document.title = p.name + ' — Deshnok Spices';
+
+    // Related products — show 3 that are NOT the current product
+    const relatedAll = [
+      { key: 'turmeric', name: 'Turmeric Powder', cat: 'Ground Spice', img: 'assets/turmeric.jpg', desc: 'High-curcumin golden turmeric, stone-ground for vibrant colour and deep earthy aroma.' },
+      { key: 'chili', name: 'Red Chili', cat: 'Whole & Ground', img: 'assets/red-chili.jpg', desc: 'Fiery, fragrant Rajasthani red chili delivering authentic heat and deep red colour.' },
+      { key: 'coriander', name: 'Coriander', cat: 'Seeds & Ground', img: 'assets/coriander.jpg', desc: 'Mild, citrusy coriander seeds and powder — hand-cleaned for export quality.' },
+      { key: 'garam-masala', name: 'Garam Masala', cat: 'Signature Blend', img: 'assets/garam-masala.jpg', desc: 'Eight whole spices, slow-roasted and stone-ground. A defining Rajasthani flavour.' },
+      { key: 'black-pepper', name: 'Black Pepper', cat: 'Peppercorns', img: 'assets/pepper.jpg', desc: 'Bold Malabar black pepper — the king of spices, whole or ground.' },
+      { key: 'cumin', name: 'Cumin Seeds', cat: 'Whole Seeds', img: 'assets/cumin.jpg', desc: 'Nutty, earthy Rajasthani cumin with intensely concentrated essential oils.' },
+    ];
+
+    const grid = document.getElementById('related-grid');
+    relatedAll.filter(r => r.key !== key).slice(0, 3).forEach((r, i) => {
+      grid.innerHTML += `
+        <div class="product-card" data-aos="fade-up" data-aos-delay="${i * 80}" onclick="window.location.href='product-detail.html?product=${r.key}'">
+          <div class="product-card-img"><img src="${r.img}" alt="${r.name}" /></div>
+          <div class="product-card-body">
+            <div class="product-card-tag">${r.cat}</div>
+            <h3>${r.name}</h3>
+            <p>${r.desc}</p>
+          </div>
+          <div class="product-card-footer">
+            <span class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </div>`;
+    });
+  </script>
+</body>
+</html>
